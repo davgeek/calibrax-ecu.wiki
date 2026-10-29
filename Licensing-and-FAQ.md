@@ -1,10 +1,10 @@
 # Licensing and FAQ
 
-## What needs a license?
+## What is free and what costs?
 
-CalibraX is free to download and try: you can open a project, browse calibrations, and edit tables and scalars without a license. **Writing a checksum-valid flash back to a real ECU, and some optional apps, require a license**, since a bad checksum can leave the ECU unable to boot.
+CalibraX is free to download and use: open a project, browse calibrations, edit tables and scalars, read the ECU and **write the flash back**. You need an account to use the application.
 
-To purchase one, contact the developer. You will receive an additional file to drop into the app's `definitions` folder that unlocks the licensed feature immediately: no account, activation server, or restart required.
+The **patches** (Boost OS conversion, Launch Control and similar) are calculated on our servers and cost **tokens**, one token per patch step. The editor, the Logger and flash writing never use tokens. Your balance and history are in Account inside the application.
 
 ## Windows SmartScreen shows "Windows protected your PC"
 

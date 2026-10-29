@@ -5,4 +5,5 @@ CalibraX is a Windows desktop application for tuning JTEC engine control units (
 - [Supported vehicles](Supported-vehicles)
 - [Supported interfaces](Supported-interfaces)
 - [Logger and trouble codes](Logger-and-trouble-codes)
+- [Guides](Guides)
 - [Licensing and FAQ](Licensing-and-FAQ)

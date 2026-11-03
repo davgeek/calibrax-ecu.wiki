@@ -1,8 +1,8 @@
 # Licensing and FAQ
 
-## What is free and what costs?
+## What needs a license and what costs?
 
-CalibraX is free to download and use: open a project, browse calibrations, edit tables and scalars, read the ECU and **write the flash back**. You need an account to use the application.
+CalibraX needs no license to read, edit or write: download it, sign in with an account, open a project, browse calibrations, edit tables and scalars, read the ECU and **write the flash back**.
 
 The **patches** (Boost OS conversion, Launch Control and similar) are calculated on our servers and cost **tokens**, one token per patch step. The editor, the Logger and flash writing never use tokens. Your balance and history are in Account inside the application.
 

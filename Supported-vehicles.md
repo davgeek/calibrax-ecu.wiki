@@ -4,7 +4,7 @@ Coverage is by part number: CalibraX shows and edits a calibration only when it 
 
 **View & edit calibration** means the tables and scalars of the part number open with the right units, scaling and axes.
 **Read / write ECU** shows what has been confirmed on a real vehicle. "Untested" does not mean unsupported: it means nobody has confirmed it yet. If you try one, please open an issue so this page can be updated.
-Writing to the ECU needs no license (see [Licensing and FAQ](Licensing-and-FAQ)).
+Writing to the ECU needs no license and is available for every calibration in these lists (see [Licensing and FAQ](Licensing-and-FAQ)); the column above shows only what has been confirmed on a real vehicle.
 
 ## JTEC (1996-1998)
 
